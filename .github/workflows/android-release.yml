@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       release_tag:
-        description: "Release version tag"
+        description: "Existing GitHub release tag to attach the APK to"
         required: true
-        default: "v0.1.0"
+        default: "V1"
 
 permissions:
   contents: write
